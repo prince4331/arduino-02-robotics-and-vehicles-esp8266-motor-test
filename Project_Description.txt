@@ -1,0 +1,4 @@
+﻿Title: ESP8266 Motor Test Access Point
+Overview: Self-hosted ESP8266 access point with HTTP API for driving a dual-motor chassis using speed presets.
+Hardware: ESP8266 NodeMCU, L298N bridge, dual DC motors, LiPo supply.
+Notes: Adjust speedCar and speed_Coeff in ESP8266_Motor_Test.ino to suit your gearbox ratios.
