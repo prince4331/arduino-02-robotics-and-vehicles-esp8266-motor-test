@@ -1,4 +1,6 @@
-﻿# ESP8266 Motor Test Access Point
+﻿# ESP8266 Motor Test
+
+![Platform](https://img.shields.io/badge/platform-ESP8266-00599C) ![Focus](https://img.shields.io/badge/focus-Motor%20Control-ff69b4) ![Status](https://img.shields.io/badge/status-Active-success)
 
 Self-hosted ESP8266 access point with HTTP API for driving a dual-motor chassis using speed presets.
 
